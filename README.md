@@ -30,7 +30,3 @@ SQLite is used to store expense records permanently.
 ## Developer
 
 Santhosh S
-
-## Application Screenshot
-
-![Expense Tracker Menu](screenshots/expense-tracker-menu.jpg)

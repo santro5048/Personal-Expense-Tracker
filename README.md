@@ -20,11 +20,17 @@ A Python-based application to manage daily expenses using SQLite.
 ## How to Run
 
 ```bash
-python expense_tracker.python## Database
+python expense_tracker.py
+```
+
+## Database
+
 SQLite is used to store expense records permanently.
 
 ## Developer
+
 Santhosh S
+
 ## Application Screenshot
 
 ![Expense Tracker Menu](screenshots/expense-tracker-menu.jpg)
